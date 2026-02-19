@@ -1,0 +1,20 @@
+
+SALE DEED
+
+Survey No: 123/4B
+Village: Thiruvanmiyur
+Taluk: Chennai
+District: Chennai
+
+This is a test document for the Land Due Diligence RAG System.
+The property is located in Survey No 123/4B.
+Total area: 1200 square feet.
+Boundaries:
+- North: Road
+- South: Plot 124
+- East: Plot 123/4A
+- West: Plot 123/5
+
+Sold by: Mr. Kumar
+Bought by: Mr. Ravi
+Date: January 10, 2024
